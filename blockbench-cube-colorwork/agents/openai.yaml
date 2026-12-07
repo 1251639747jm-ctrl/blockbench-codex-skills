@@ -1,0 +1,4 @@
+interface:
+  display_name: "纯 Cube 雕色与限色烘焙"
+  short_description: "沿色界共边勾形、填实与减块，统一纹素并按材质限色烘焙。"
+  default_prompt: "用 $blockbench-cube-colorwork 按参考先做纯色几何，再检查接面、统一纹素并烘焙光影。"
